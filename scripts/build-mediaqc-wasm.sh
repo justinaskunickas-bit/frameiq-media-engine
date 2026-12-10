@@ -11,8 +11,8 @@
 set -euo pipefail
 
 EMSDK_VERSION=4.0.10
-FFMPEG_VERSION=7.1.1
-FFMPEG_SHA256=733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1
+FFMPEG_VERSION=7.1.6
+FFMPEG_SHA256=d1406dea139dba8b99409d78222272fe25fe30cc5dad7e11c70874f45e4ed17f
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 WORK="${MEDIAQC_WORK:-$HOME/frameiq-build}"
@@ -107,7 +107,7 @@ link_engine() { # $1 = flavour  $2 = thread cflags  $3 = extra link flags
     "$prefix/lib/libswscale.a" "$prefix/lib/libswresample.a" "$prefix/lib/libavutil.a" \
     --js-library "$ROOT/wasm/mediaqc/mediaqc_lib.js" \
     -sMODULARIZE=1 -sEXPORT_ES6=1 -sEXPORT_NAME=createMediaQc -sENVIRONMENT=web,worker,node \
-    -sALLOW_MEMORY_GROWTH=1 -sINITIAL_MEMORY=33554432 -sMAXIMUM_MEMORY=2147483648 -sSTACK_SIZE=1048576 \
+    -sALLOW_MEMORY_GROWTH=1 -sABORTING_MALLOC=1 -sINITIAL_MEMORY=33554432 -sMAXIMUM_MEMORY=2147483648 -sSTACK_SIZE=1048576 \
     -sFILESYSTEM=0 -sEXIT_RUNTIME=0 \
     -sEXPORTED_FUNCTIONS=_aq_open,_aq_probe_json,_aq_set_options,_aq_set_mode,_aq_set_video_options,_aq_add_programme,_aq_set_programme_channel,_aq_run,_aq_result_json,_aq_emit_thumbs,_aq_version_json,_aq_rewrap_check,_aq_rewrap,_aq_conv_setup,_aq_conv_step,_aq_conv_frame_ptr,_aq_conv_frame_pts,_aq_conv_frame_dur,_aq_conv_buf,_aq_conv_put_video,_aq_conv_finish,_aq_conv_loudness \
     -sEXPORTED_RUNTIME_METHODS=UTF8ToString,wasmMemory \

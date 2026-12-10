@@ -60,7 +60,7 @@
 #include <pthread.h>
 #endif
 
-#define AQ_ENGINE_VERSION "2.5.1"
+#define AQ_ENGINE_VERSION "2.5.2"
 #define AQ_MAX_CH 64
 #define AQ_MAX_PROG 64
 #define AQ_MAX_THREADS 16

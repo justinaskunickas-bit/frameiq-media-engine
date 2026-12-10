@@ -1,8 +1,8 @@
-# Notices — FrameIQ Media Engine 2.5.1
+# Notices — FrameIQ Media Engine 2.5.2
 
-**FFmpeg 7.1.1**
+**FFmpeg 7.1.6**
 
-- Copyright (c) 2000-2025 the FFmpeg developers. See `licenses/FFmpeg-CREDITS.txt` and the
+- Copyright (c) 2000-2026 the FFmpeg developers. See `licenses/FFmpeg-CREDITS.txt` and the
   copyright headers in the source files.
 - Libraries used: libavformat, libavcodec, libavutil, libavfilter, libswscale and libswresample,
   statically linked.

@@ -9,14 +9,14 @@ module from source with your modified FFmpeg.
 ```sh
 export MEDIAQC_WORK=$HOME/frameiq-engine-work      # any empty directory
 mkdir -p "$MEDIAQC_WORK"
-cp ../ffmpeg-7.1.1.tar.xz "$MEDIAQC_WORK/" # the verified, unmodified release tarball
-tar -C "$MEDIAQC_WORK" -xf "$MEDIAQC_WORK/ffmpeg-7.1.1.tar.xz"
-# ... edit any file under $MEDIAQC_WORK/ffmpeg-7.1.1/ ...
+cp ../ffmpeg-7.1.6.tar.xz "$MEDIAQC_WORK/" # the verified, unmodified release tarball
+tar -C "$MEDIAQC_WORK" -xf "$MEDIAQC_WORK/ffmpeg-7.1.6.tar.xz"
+# ... edit any file under $MEDIAQC_WORK/ffmpeg-7.1.6/ ...
 bash scripts/build-mediaqc-wasm.sh
 ```
 
 The build script verifies the checksum of the **tarball** and then builds from the extracted tree
-`$MEDIAQC_WORK/ffmpeg-7.1.1/`, including your changes. If you change the configure line
+`$MEDIAQC_WORK/ffmpeg-7.1.6/`, including your changes. If you change the configure line
 (for example to enable another component), keep it LGPL-only, or the script will stop. The result is
 written to `public/engines/mediaqc/`:
 

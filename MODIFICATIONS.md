@@ -1,7 +1,7 @@
 # Modifications to FFmpeg
 
-FFmpeg 7.1.1 is used **unmodified**: the official release tarball `ffmpeg-7.1.1.tar.xz`
-(sha256 `733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1`). The changes diff is empty.
+FFmpeg 7.1.6 is used **unmodified**: the official release tarball `ffmpeg-7.1.6.tar.xz`
+(sha256 `d1406dea139dba8b99409d78222272fe25fe30cc5dad7e11c70874f45e4ed17f`). The changes diff is empty.
 
 Evidence, checked automatically when this package was generated:
 

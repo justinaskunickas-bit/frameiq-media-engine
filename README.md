@@ -1,4 +1,4 @@
-# FrameIQ Media Engine 2.5.1 — corresponding source
+# FrameIQ Media Engine 2.5.2 — corresponding source
 
 This is the complete corresponding source of the **FrameIQ Media Engine** WebAssembly modules,
 `mediaqc-st.{js,wasm}` (single-threaded) and `mediaqc-mt.{js,wasm}` (multithreaded). FrameIQ
@@ -11,8 +11,8 @@ reports) is a separate, proprietary work and is not part of this package.
 
 | Item             | Value                                                                                                 |
 | ---------------- | ----------------------------------------------------------------------------------------------------- |
-| Engine version   | 2.5.1 (`aq_version_json().engine`)                                                         |
-| FFmpeg           | 7.1.1, **unmodified**: `ffmpeg-7.1.1.tar.xz`, sha256 `733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1` (see FFMPEG-SOURCE.md) |
+| Engine version   | 2.5.2 (`aq_version_json().engine`)                                                         |
+| FFmpeg           | 7.1.6, **unmodified**: `ffmpeg-7.1.6.tar.xz`, sha256 `d1406dea139dba8b99409d78222272fe25fe30cc5dad7e11c70874f45e4ed17f` (see FFMPEG-SOURCE.md) |
 | FFmpeg libraries | libavformat, libavcodec, libavutil, libavfilter, libswscale, libswresample (static)                   |
 | FFmpeg licence   | "LGPL version 2.1 or later"; no `--enable-gpl`, `--enable-version3` or `--enable-nonfree`             |
 | Other components | libebur128 1.2.6 (MIT, unmodified), `sys/queue.h` (BSD-3-Clause), Emscripten 4.0.10 runtime  |
@@ -44,7 +44,7 @@ Requirements: Linux, or WSL on Windows, with bash, make, git, curl, xz, python3 
 free disk space. No root is needed. The first build installs emsdk and takes roughly 10–20 minutes.
 
 ```sh
-# 1. Put ffmpeg-7.1.1.tar.xz next to this directory (or inside it). It is offered from the
+# 1. Put ffmpeg-7.1.6.tar.xz next to this directory (or inside it). It is offered from the
 #    same place as this archive. Without it the build script downloads it from ffmpeg.org.
 # 2. Build both flavours and compare them with the distributed files:
 bash build.sh

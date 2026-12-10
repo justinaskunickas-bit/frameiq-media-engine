@@ -6,7 +6,7 @@
 #   MEDIAQC_WORK=<dir>       work directory (default ~/frameiq-build); emsdk and FFmpeg objects go here
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-FFMPEG_TARBALL="ffmpeg-7.1.1.tar.xz"
+FFMPEG_TARBALL="ffmpeg-7.1.6.tar.xz"
 WORK="${MEDIAQC_WORK:-$HOME/frameiq-build}"
 mkdir -p "$WORK"
 
@@ -16,14 +16,14 @@ if [ ! -f "$WORK/$FFMPEG_TARBALL" ]; then
     if [ -f "$c" ]; then cp "$c" "$WORK/$FFMPEG_TARBALL" && break; fi
   done
 fi
-echo "733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1  $WORK/$FFMPEG_TARBALL" | sha256sum -c --quiet 2>/dev/null ||
+echo "d1406dea139dba8b99409d78222272fe25fe30cc5dad7e11c70874f45e4ed17f  $WORK/$FFMPEG_TARBALL" | sha256sum -c --quiet 2>/dev/null ||
   echo "[build] FFmpeg tarball not found locally or not verified; the build script downloads it from ffmpeg.org"
 
 MEDIAQC_WORK="$WORK" bash "$HERE/scripts/build-mediaqc-wasm.sh"
 
 echo "[build] comparing with the distributed engine (expected/SHA256SUMS):"
 if (cd "$HERE/public/engines/mediaqc" && sha256sum -c "$HERE/expected/SHA256SUMS"); then
-  echo "[build] RESULT: bit-identical to the distributed FrameIQ Media Engine 2.5.1"
+  echo "[build] RESULT: bit-identical to the distributed FrameIQ Media Engine 2.5.2"
 else
   echo "[build] RESULT: differs from the distributed engine (expected if you modified the sources)"
   exit 3
