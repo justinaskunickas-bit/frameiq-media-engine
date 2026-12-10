@@ -1,0 +1,5 @@
+# SHA-256 of every distributed source archive and FFmpeg tarball. These files are release
+# attachments (and are served at /engines/mediaqc/source/), not part of the tree: download them,
+# then run: sha256sum -c --ignore-missing CHECKSUMS.sha256
+debfd696a03c71c0fd4a8608bbf0f709e5e949f9c0620b64cef2364fdf0cd940  frameiq-media-engine-2.5.1-source.tar.gz
+733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1  ffmpeg-7.1.1.tar.xz

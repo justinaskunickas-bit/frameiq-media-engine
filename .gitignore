@@ -1,0 +1,5 @@
+# Build outputs and downloaded sources (see build.sh)
+/build/
+/out/
+/ffmpeg-*/
+*.tar.xz

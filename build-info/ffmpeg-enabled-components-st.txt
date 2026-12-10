@@ -1,0 +1,53 @@
+Enabled decoders:
+aac                     mpeg2video              pcm_s16le_planar
+aac_latm                opus                    pcm_s24be
+ac3                     pcm_alaw                pcm_s24daud
+alac                    pcm_bluray              pcm_s24le
+eac3                    pcm_dvd                 pcm_s32be
+flac                    pcm_f32be               pcm_s32le
+h264                    pcm_f32le               pcm_s8
+hevc                    pcm_f64be               pcm_u8
+mp2                     pcm_f64le               prores
+mp2float                pcm_mulaw               s302m
+mp3                     pcm_s16be               vorbis
+mp3float                pcm_s16le
+
+Enabled encoders:
+aac
+
+Enabled hwaccels:
+
+Enabled parsers:
+aac                     h264                    mpegvideo
+aac_latm                hevc                    opus
+ac3                     mlp                     vorbis
+flac                    mpegaudio
+
+Enabled demuxers:
+aac                     flac                    mxf
+ac3                     matroska                ogg
+aiff                    mov                     w64
+avi                     mp3                     wav
+caf                     mpegps
+eac3                    mpegts
+
+Enabled muxers:
+matroska                mp4
+mov                     mxf
+
+Enabled protocols:
+
+Enabled filters:
+aformat                 format                  scale
+aresample               fps                     setsar
+bwdif                   loudnorm
+
+Enabled bsfs:
+aac_adtstoasc           pgs_frame_merge
+pcm_rechunk             vp9_superframe
+
+Enabled indevs:
+
+Enabled outdevs:
+
+License: LGPL version 2.1 or later
